@@ -7,6 +7,15 @@ Compatible with the standard Hermes plugin interface.
 
 from __future__ import annotations
 
+import os
+import sys
+
+# Ensure the plugin directory is on sys.path so absolute imports work
+# whether this file is loaded as a package by Hermes or run directly.
+_PLUGIN_DIR = os.path.dirname(os.path.abspath(__file__))
+if _PLUGIN_DIR not in sys.path:
+    sys.path.insert(0, _PLUGIN_DIR)
+
 from tools import TOOLS
 
 
