@@ -1,0 +1,26 @@
+name: google_meet_v2
+version: 1.0.0
+description: >
+  Join a Google Meet, transcribe captions with speaker identification,
+  speak via free TTS (no OpenAI key required), and auto-generate
+  meeting notes with action items. Works on Linux (PulseAudio + PipeWire)
+  and macOS (BlackHole, auto-switches audio input).
+author: MEETHERMES / NousResearch fork
+kind: standalone
+platforms:
+  - linux
+  - macos
+provides_tools:
+  - meet_join
+  - meet_leave
+  - meet_status
+  - meet_transcript
+  - meet_say
+  - meet_summarize
+hooks:
+  - on_session_end
+python_requires: ">=3.10"
+pip_requires:
+  - playwright
+  - edge-tts
+  - filelock

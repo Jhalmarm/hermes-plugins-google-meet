@@ -1,0 +1,19 @@
+[meet]
+# Display name shown to other participants in the meeting
+guest_name = "Verlina"
+
+# Browser language for captions (affects Google Meet's speech-to-text language)
+# Examples: "es-419" (Spanish Latin America), "es-ES" (Spain), "en-US", "pt-BR"
+caption_language = "es-419"
+
+# Message sent in the meeting chat when the bot joins.
+# "DEFAULT" = built-in consent message.
+# ""        = silent, no announcement.
+# Any text  = custom message.
+consent_message = "Hola, soy la Asistente AI de Jhalmar estaré por acá tomando notas"
+
+# Default recording mode: "transcribe" (listen only) or "realtime" (bot can speak)
+default_mode = "transcribe"
+
+# Maximum meeting duration in seconds (default: 2 hours)
+default_duration = 7200
